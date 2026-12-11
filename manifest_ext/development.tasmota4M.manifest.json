@@ -9,8 +9,20 @@
             "improv": true,
             "parts": [
                 {
-                    "path": "https://arendst.github.io/Tasmota-firmware/release-firmware/tasmota32/tasmota32.factory.bin",
-                    "offset": 0
+                    "path": "https://arendst.github.io/Tasmota-firmware/firmware/tasmota32/tasmota32.factory.bin",
+                    "offset": 0,
+                    "size": 2241168
+                }
+            ]
+        },
+        {
+            "chipFamily": "ESP32-C2",
+            "improv": true,
+            "parts": [
+                {
+                    "path": "https://arendst.github.io/Tasmota-firmware/firmware/tasmota32/tasmota32c2.factory.bin",
+                    "offset": 0,
+                    "size": 2146720
                 }
             ]
         },
@@ -19,8 +31,9 @@
             "improv": true,
             "parts": [
                 {
-                    "path": "https://arendst.github.io/Tasmota-firmware/release-firmware/tasmota32/tasmota32c3.factory.bin",
-                    "offset": 0
+                    "path": "https://arendst.github.io/Tasmota-firmware/firmware/tasmota32/tasmota32c3.factory.bin",
+                    "offset": 0,
+                    "size": 2255936
                 }
             ]
         },
@@ -29,8 +42,9 @@
             "improv": true,
             "parts": [
                 {
-                    "path": "https://arendst.github.io/Tasmota-firmware/release-firmware/tasmota32/tasmota32s2.factory.bin",
-                    "offset": 0
+                    "path": "https://arendst.github.io/Tasmota-firmware/firmware/tasmota32/tasmota32s2.factory.bin",
+                    "offset": 0,
+                    "size": 2103296
                 }
             ]
         },
@@ -39,8 +53,20 @@
             "improv": true,
             "parts": [
                 {
-                    "path": "https://arendst.github.io/Tasmota-firmware/release-firmware/tasmota32/tasmota32s3.factory.bin",
-                    "offset": 0
+                    "path": "https://arendst.github.io/Tasmota-firmware/firmware/tasmota32/tasmota32s3.factory.bin",
+                    "offset": 0,
+                    "size": 2139408
+                }
+            ]
+        },
+        {
+            "chipFamily": "ESP32-S31",
+            "improv": true,
+            "parts": [
+                {
+                    "path": "https://arendst.github.io/Tasmota-firmware/firmware/tasmota32/tasmota32s31.factory.bin",
+                    "offset": 0,
+                    "size": 2330496
                 }
             ]
         },
@@ -49,8 +75,9 @@
             "improv": true,
             "parts": [
                 {
-                    "path": "https://arendst.github.io/Tasmota-firmware/release-firmware/tasmota/tasmota-4M.bin",
-                    "offset": 0
+                    "path": "https://arendst.github.io/Tasmota-firmware/firmware/tasmota/tasmota-4M.bin",
+                    "offset": 0,
+                    "size": 726752
                 }
             ]
         }
